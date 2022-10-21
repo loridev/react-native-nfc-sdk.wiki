@@ -1,11 +1,11 @@
 # Contents
-- ### [Classes](#Classes)
-  - #### [NdefTools](#NdefTools)
-  - #### [HceTools](#HceTools)
-- ### [Types](#Types)
-  - #### [HceOptions](#HceOptions)
-  - #### [HceReadHandler](#HceReadHandler)
-  - #### [NdefTagInfo](#NdefTagInfo)
+- [Classes](#Classes)
+  - [NdefTools](#NdefTools)
+  - [HceTools](#HceTools)
+- [Types](#Types)
+  - [HceOptions](#HceOptions)
+  - [HceReadHandler](#HceReadHandler)
+  - [NdefTagInfo](#NdefTagInfo)
 
 # Classes
 ## NdefTools
@@ -46,7 +46,8 @@ The payload of the Ndef tag that will be emulated in your phone
 #### writable: boolean
 Wether the Ndef tag that will be emulated in your phone can be assigned another payload (content) or not
 
-## HceReadHandler (): void
+## HceReadHandler
+### (): void
 Callback that will be triggered when the emulated tag is read
 
 ## NdefTagInfo
